@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "deviceId": "aa11bb22cc33dd44ee55ff6677889900aabbccddeeff00112233445566778899",
+  "privateKeyPem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIRawBotPrivateKeyDataDifferentFromInitial0000\n-----END PRIVATE KEY-----",
+  "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEARawBotPublicKeyDataDifferentFromConfiguredBot00=\n-----END PUBLIC KEY-----"
+}

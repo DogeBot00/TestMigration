@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "profiles": {
+    "openai-codex:default": {
+      "type": "oauth",
+      "provider": "openai-codex",
+      "access": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IlRlc3QiLCJpYXQiOjE1MTYyMzkwMjJ9.fake-signature",
+      "refresh": "rt_WJOkBqdIkqsjO3uRAYJfakeRefreshTokenForTesting",
+      "expires": 1771925035489,
+      "accountId": "1cae373b-aa32-4ab8-a6ff-a48b66d935bf"
+    },
+    "xai:default": {
+      "type": "api_key",
+      "provider": "xai",
+      "key": "FAKE-XAI-KEY-FOR-TESTING-ONLY-NOT-A-REAL-KEY-00000000000000000000000000000000"
+    }
+  }
+}

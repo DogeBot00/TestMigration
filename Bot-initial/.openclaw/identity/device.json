@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "deviceId": "2f32785db861acc89f2738a1943eb09f12179954d751e7308566ebbc20bd0690",
+  "privateKeyPem": "-----BEGIN PRIVATE KEY-----\nMC4CAQAwBQYDK2VwBCIEIFake1PrivateKeyDataForTestingPurposesOnly00000\n-----END PRIVATE KEY-----",
+  "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAURs519pdkVzI92qUfHUvXk-Y16yFxjNoAL_-vV01XYM=\n-----END PUBLIC KEY-----"
+}

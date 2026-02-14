@@ -1,0 +1,5 @@
+{"ts":"2026-02-14T08:59:56.811Z","action":"config.write","source":"wizard.onboard"}
+{"ts":"2026-02-14T09:24:35.718Z","action":"config.write","source":"wizard.configure"}
+{"ts":"2026-02-14T09:30:00.000Z","action":"config.write","source":"openclaw configure --section web"}
+{"ts":"2026-02-14T10:00:00.000Z","action":"config.write","source":"wizard.configure"}
+{"ts":"2026-02-14T10:30:00.000Z","action":"config.write","source":"wizard.configure"}

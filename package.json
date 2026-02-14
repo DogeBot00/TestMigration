@@ -1,0 +1,15 @@
+{
+  "name": "openclaw-config-cloner",
+  "version": "1.0.0",
+  "description": "Clone .openclaw bot configuration from a configured source to a raw target",
+  "main": "src/clone-config.js",
+  "bin": {
+    "clone-config": "src/clone-config.js"
+  },
+  "scripts": {
+    "clone": "node src/clone-config.js",
+    "test": "node --test tests/"
+  },
+  "keywords": ["openclaw", "config", "migration", "clone"],
+  "license": "MIT"
+}

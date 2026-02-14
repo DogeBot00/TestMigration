@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "active": "f5fa793f-91b3-43da-ba62-932f77d0a8c1",
+  "sessions": {
+    "f5fa793f-91b3-43da-ba62-932f77d0a8c1": {
+      "id": "f5fa793f-91b3-43da-ba62-932f77d0a8c1",
+      "createdAt": "2026-02-14T09:00:00.000Z",
+      "origin": "heartbeat"
+    }
+  }
+}

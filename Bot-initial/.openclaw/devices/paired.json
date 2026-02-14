@@ -1,0 +1,18 @@
+{
+  "2f32785db861acc89f2738a1943eb09f12179954d751e7308566ebbc20bd0690": {
+    "deviceId": "2f32785db861acc89f2738a1943eb09f12179954d751e7308566ebbc20bd0690",
+    "publicKey": "URs519pdkVzI92qUfHUvXk-Y16yFxjNoAL_-vV01XYM",
+    "platform": "linux",
+    "clientId": "openclaw-probe",
+    "clientMode": "probe",
+    "role": "operator",
+    "tokens": {
+      "operator": {
+        "token": "e85ecdcb6b38423ba3faf5463bdc5657",
+        "role": "operator",
+        "scopes": ["operator.admin", "operator.approvals", "operator.pairing"]
+      }
+    },
+    "lastUsedAtMs": 1771061077983
+  }
+}
